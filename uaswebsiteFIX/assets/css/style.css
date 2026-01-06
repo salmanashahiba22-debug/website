@@ -1,0 +1,113 @@
+/* ===== GLOBAL ===== */
+html, body {
+    margin: 0;
+    padding: 0;
+    background-color: #faebd7;
+    color: #FC8EAC;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    min-height: 100%;
+}
+
+/* ===== CONTAINER UMUM ===== */
+.container {
+    padding: 30px;
+    text-align: center;
+}
+
+/* ===== JUDUL ===== */
+h1, h2 {
+    text-align: center;
+    color: #FC8EAC;
+}
+
+/* ===== MENU ===== */
+.menu {
+    background-color: #FC8EAC;
+    padding: 15px;
+    text-align: center;
+}
+
+.menu a {
+    color: #FFD1DC;
+    font-size: 20px;
+    text-decoration: none;
+    margin: 0 8px;
+}
+
+.menu a:hover {
+    color: #ffffff;
+}
+
+/* ===== PROFIL ===== */
+.profil-container {
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+    padding: 30px;
+}
+
+.profil-container img {
+    margin: 15px 0;
+}
+
+/* ===== PRODUK ===== */
+.produk-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    max-width: 1400px;
+    margin: auto;
+}
+
+.produk {
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 12px;
+}
+
+.produk img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 600px) {
+    .produk-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+.header {
+    width: 100%;
+    background-color: #faebd7;
+    padding: 15px 30px;
+    box-sizing: border-box;
+}
+
+.header-card {
+    background-color: #ffffff;
+    padding: 12px 25px;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #d78195;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.12);
+    display: inline-block;
+}
+.notif{
+    padding:15px 20px;
+    border-radius:10px;
+    margin-bottom:20px;
+    animation: slideFade 0.6s ease;
+}
+.danger{
+    background:#f8d7da;
+    color:#721c24;
+    border-left:6px solid #dc3545;
+}
+@keyframes slideFade{
+    from{opacity:0;transform:translateY(-20px)}
+    to{opacity:1;transform:translateY(0)}
+}
